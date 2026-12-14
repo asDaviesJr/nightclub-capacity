@@ -1,0 +1,23 @@
+# Node
+node_modules/
+client/build/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local data and settings
+server/club_demo.db
+*.db
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+screenshots/
