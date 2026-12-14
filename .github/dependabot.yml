@@ -4,6 +4,10 @@ updates:
     directory: /client
     schedule:
       interval: monthly
+    ignore:
+      # Course project: major upgrades (for example React 17 to 19) need code changes.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: pip
     directory: /server
     schedule:
